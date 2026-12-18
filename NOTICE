@@ -1,0 +1,15 @@
+swift-csv
+Copyright (c) 2026 The bare-swift Project Authors.
+
+This product is licensed under the Apache License, Version 2.0, with LLVM
+exceptions. See LICENSE for details.
+
+This product includes software derived from the following Rust crates:
+
+  csv-core  — https://crates.io/crates/csv-core  (Unlicense OR MIT)
+  csv       — https://crates.io/crates/csv       (Unlicense OR MIT)
+
+See those crates for the original source and license. The Swift translation
+is independent; no Rust source is included. The test suite ports the unit
+tests in csv-core 0.1.12 src/reader.rs and src/writer.rs, and csv 1.3.1
+src/reader.rs, src/writer.rs, src/byte_record.rs and src/string_record.rs.
